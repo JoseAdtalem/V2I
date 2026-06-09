@@ -1,0 +1,16 @@
+# Next.js build output — do not sync to OneDrive/cloud
+.next/
+out/
+
+# Vercel
+.vercel/
+
+# Node modules
+node_modules/
+
+# Env files
+.env*
+!.env.example
+
+# OS
+.DS_Store
